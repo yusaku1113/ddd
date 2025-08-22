@@ -1,4 +1,6 @@
-package jp.co.sss.crud.domain.entity.employeea;
+package jp.co.sss.crud.domain.entity.employee;
+
+import java.util.Date;
 
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
@@ -24,7 +26,7 @@ public class Employee {
 	private Address address;
 
 	@Column
-	private Birthday birthday;
+	private Date birthday;
 
 	@Column
 	private Authority authority;
