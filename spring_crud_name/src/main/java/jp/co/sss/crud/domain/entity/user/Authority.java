@@ -1,4 +1,4 @@
-package jp.co.sss.crud.domain.entity.employee;
+package jp.co.sss.crud.domain.entity.user;
 
 import java.util.Objects;
 

@@ -7,6 +7,9 @@ import jakarta.persistence.Entity;
 import jakarta.persistence.Id;
 import jakarta.persistence.Table;
 
+import jp.co.sss.crud.domain.entity.user.Authority;
+import jp.co.sss.crud.domain.entity.user.Password;
+
 @Entity
 @Table(name = "employee")
 public class Employee {
